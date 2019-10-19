@@ -1,10 +1,8 @@
 # Front end
-## [Documentation](documentation)
+### [Documentation](documentation)
 
-# REST API
-## v1
-### [Users](Users)	 
-### [Teams](Teams)
+# REST API	
+### [v1](v1)	 
 
 # Backend
-## [Documentation](documentation)
+### [Documentation](documentation)
